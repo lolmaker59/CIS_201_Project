@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hassan & Abdullah | Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="showCurrentDate(); showFooterYear();">
+
+  <header class="site-header">
+    <nav class="topnav" id="mainNav">
+      <span class="brand">Hassan&nbsp;&amp;&nbsp;Abdullah</span>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" id="current-page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="icon" id="navToggleBtn" onclick="toggleNav()" aria-label="Toggle navigation menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Our Projects</h1>
+    <p>A few practice projects from this course and our own learning. Each card is a short, self-contained idea rather than a live deployed app.</p>
+
+    <div class="grid-3">
+      <div class="card">
+        <img src="images/project1.png" alt="Campus Events App cover graphic">
+        <h3>Campus Events App</h3>
+        <p>A concept page for browsing and RSVPing to university events.</p>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">By Hassan</span>
+      </div>
+      <div class="card">
+        <img src="images/project2.png" alt="Budget Tracker cover graphic">
+        <h3>Budget Tracker</h3>
+        <p>A simple form-based tool for logging daily expenses by category.</p>
+        <span class="tag">HTML</span><span class="tag">JavaScript</span><span class="tag">By Abdullah</span>
+      </div>
+      <div class="card">
+        <img src="images/project3.png" alt="Weather Dashboard cover graphic">
+        <h3>Weather Dashboard</h3>
+        <p>A layout practicing cards, grids, and responsive design.</p>
+        <span class="tag">CSS</span><span class="tag">Responsive</span><span class="tag">By Both</span>
+      </div>
+    </div>
+
+    <h2 class="section-title" style="margin-top:50px;">Project Cost Estimator</h2>
+    <p style="text-align:center;">A small JavaScript demo: pick a project type and estimated hours to calculate a rough cost.</p>
+
+    <div class="calc-box">
+      <div class="calc-row">
+        <label for="project-type">Project type</label>
+        <select id="project-type">
+          <option value="landing">Landing page</option>
+          <option value="portfolio">Portfolio site</option>
+          <option value="ecommerce">Online store</option>
+          <option value="webapp">Web application</option>
+        </select>
+      </div>
+      <div class="calc-row">
+        <label for="project-hours">Estimated hours</label>
+        <input type="number" id="project-hours" min="1" value="10">
+      </div>
+      <button class="btn" type="button" onclick="estimateCost()">Calculate</button>
+      <p id="calc-output"></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Today is: <span id="current-date"></span></p>
+    <p>
+      <a href="index.html">Home</a> &middot;
+      <a href="about.html">About</a> &middot;
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>&copy; <span id="footer-year"></span> Hassan &amp; Abdullah &mdash; CIS 201 Course Project</p>
+    <button id="themeToggle" onclick="toggleDarkMode()" class="btn btn-secondary" style="margin-top:10px;">Dark Mode</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

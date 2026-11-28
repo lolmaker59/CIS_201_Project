@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hassan & Abdullah | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="showCurrentDate(); showFooterYear();">
+
+  <header class="site-header">
+    <nav class="topnav" id="mainNav">
+      <span class="brand">Hassan&nbsp;&amp;&nbsp;Abdullah</span>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" id="current-page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="icon" id="navToggleBtn" onclick="toggleNav()" aria-label="Toggle navigation menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hi, we're Hassan &amp; Abdullah</h1>
+    <p>Two Computer Engineering students building clean, simple websites with HTML, CSS and JavaScript. This site is our CIS 201 course project.</p>
+    <a href="projects.html" class="btn">View Our Projects</a>
+    <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">What This Site Covers</h2>
+    <p>
+      This website was built for the CIS 201 &ndash; Fundamentals of Web Design course project.
+      It contains four interconnected pages sharing the same header, footer and navigation menu,
+      and demonstrates HTML structure, CSS styling, and simple JavaScript interactivity.
+    </p>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>HTML</h3>
+        <p>Headings, paragraphs, links, images, lists, a table, and a form.</p>
+      </div>
+      <div class="card">
+        <h3>CSS</h3>
+        <p>An external stylesheet with selectors, colors, fonts, borders, spacing and a responsive layout.</p>
+      </div>
+      <div class="card">
+        <h3>JavaScript</h3>
+        <p>Form validation, a dark mode toggle, an FAQ accordion, and a simple cost calculator.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Today is: <span id="current-date"></span></p>
+    <p>
+      <a href="about.html">About</a> &middot;
+      <a href="projects.html">Projects</a> &middot;
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>&copy; <span id="footer-year"></span> Hassan &amp; Abdullah &mdash; CIS 201 Course Project</p>
+    <button id="themeToggle" onclick="toggleDarkMode()" class="btn btn-secondary" style="margin-top:10px;">Dark Mode</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

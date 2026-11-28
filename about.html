@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hassan & Abdullah | About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="showCurrentDate(); showFooterYear();">
+
+  <header class="site-header">
+    <nav class="topnav" id="mainNav">
+      <span class="brand">Hassan&nbsp;&amp;&nbsp;Abdullah</span>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" id="current-page">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="icon" id="navToggleBtn" onclick="toggleNav()" aria-label="Toggle navigation menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>About Us</h1>
+    <p>
+      We're two Computer Engineering students currently learning the fundamentals of web design:
+      HTML for structure, CSS for styling, and JavaScript for interactivity. This page introduces
+      both of us and the skills behind this project.
+    </p>
+
+    <div class="grid-2">
+      <div class="card">
+        <img src="images/avatar-hassan.png" alt="Avatar illustration with the initial H" width="150">
+        <h3>Hassan</h3>
+        <p>Focused on structure and layout &ndash; wrote most of the HTML and CSS for this project.</p>
+      </div>
+      <div class="card">
+        <img src="images/avatar-abdullah.png" alt="Avatar illustration with the initial A" width="150">
+        <h3>Abdullah</h3>
+        <p>Focused on interactivity &ndash; wrote most of the JavaScript for this project.</p>
+      </div>
+    </div>
+
+    <h2>Education</h2>
+    <table>
+      <caption>Current studies</caption>
+      <tr>
+        <th>Level</th>
+        <th>Field</th>
+        <th>Course</th>
+      </tr>
+      <tr>
+        <td>University</td>
+        <td>Computer Engineering</td>
+        <td>CIS 201 &ndash; Fundamentals of Web Design</td>
+      </tr>
+    </table>
+
+    <h2>Skills</h2>
+    <table>
+      <caption>Team skill confidence levels</caption>
+      <tr>
+        <th>Skill</th>
+        <th>Level</th>
+        <th>Notes</th>
+      </tr>
+      <tr>
+        <td>HTML</td>
+        <td>Comfortable</td>
+        <td>Structure, forms, semantic tags</td>
+      </tr>
+      <tr>
+        <td>CSS</td>
+        <td>Comfortable</td>
+        <td>Selectors, layout, responsive design</td>
+      </tr>
+      <tr>
+        <td>JavaScript</td>
+        <td>Learning</td>
+        <td>DOM, events, simple validation</td>
+      </tr>
+    </table>
+
+    <h2>Technologies &amp; Interests</h2>
+    <div class="two-col-lists">
+      <ul>
+        <li>Tools we use</li>
+        <li>VS Code</li>
+        <li>Git &amp; GitHub</li>
+        <li>Chrome DevTools</li>
+      </ul>
+      <ol>
+        <li>Learning roadmap</li>
+        <li>HTML &amp; CSS fundamentals</li>
+        <li>JavaScript basics (this course)</li>
+        <li>Frameworks (next step)</li>
+      </ol>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="accordion">
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleFAQ('faq1')">What was this site built for?</button>
+        <div class="accordion-body" id="faq1">
+          <p>It's the course project for CIS 201 &ndash; Fundamentals of Web Design, showing HTML, CSS and JavaScript together.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleFAQ('faq2')">What pages does the site have?</button>
+        <div class="accordion-body" id="faq2">
+          <p>Home, About, Projects and Contact &ndash; all linked through the navigation menu at the top.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleFAQ('faq3')">Is the dark mode on while you're on this page?</button>
+        <div class="accordion-body" id="faq3">
+          <p>Yes &ndash; use the Dark Mode button in the footer. It resets when you move to a new page, since it's just a quick style toggle.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Today is: <span id="current-date"></span></p>
+    <p>
+      <a href="index.html">Home</a> &middot;
+      <a href="projects.html">Projects</a> &middot;
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>&copy; <span id="footer-year"></span> Hassan &amp; Abdullah &mdash; CIS 201 Course Project</p>
+    <button id="themeToggle" onclick="toggleDarkMode()" class="btn btn-secondary" style="margin-top:10px;">Dark Mode</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
