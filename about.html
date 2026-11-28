@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hassan & Abdullah | About</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="showCurrentDate(); showFooterYear();">
+
+  <nav class="navbar navbar-expand-md navbar-dark site-header">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Hassan &amp; Abdullah</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h1>About Us</h1>
+    <p>
+      We're two Computer Engineering students currently learning the fundamentals of web design:
+      HTML for structure, CSS for styling, and JavaScript for interactivity. This page introduces
+      both of us and the skills behind this project.
+    </p>
+
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <div class="card-box text-center">
+          <img src="images/avatar-hassan.png" alt="Avatar illustration with the initial H" width="150">
+          <h3>Hassan</h3>
+          <p>Focused on structure and layout &ndash; wrote most of the HTML and CSS for this project.</p>
+        </div>
+      </div>
+      <div class="col-md-6 mb-3">
+        <div class="card-box text-center">
+          <img src="images/avatar-abdullah.png" alt="Avatar illustration with the initial A" width="150">
+          <h3>Abdullah</h3>
+          <p>Focused on interactivity &ndash; wrote most of the JavaScript for this project.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="mt-4">Education</h2>
+    <table class="table table-bordered">
+      <caption>Current studies</caption>
+      <tr>
+        <th>Level</th>
+        <th>Field</th>
+        <th>Course</th>
+      </tr>
+      <tr>
+        <td>University</td>
+        <td>Computer Engineering</td>
+        <td>CIS 201 &ndash; Fundamentals of Web Design</td>
+      </tr>
+    </table>
+
+    <h2>Skills</h2>
+    <table class="table table-bordered">
+      <caption>Team skill confidence levels</caption>
+      <tr>
+        <th>Skill</th>
+        <th>Level</th>
+        <th>Notes</th>
+      </tr>
+      <tr>
+        <td>HTML</td>
+        <td>Comfortable</td>
+        <td>Structure, forms, semantic tags</td>
+      </tr>
+      <tr>
+        <td>CSS</td>
+        <td>Comfortable</td>
+        <td>Selectors, layout, responsive design</td>
+      </tr>
+      <tr>
+        <td>JavaScript</td>
+        <td>Learning</td>
+        <td>DOM, events, simple validation</td>
+      </tr>
+    </table>
+
+    <h2>Technologies &amp; Interests</h2>
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <div class="card-box">
+          <ul>
+            <li>Tools we use</li>
+            <li>VS Code</li>
+            <li>Git &amp; GitHub</li>
+            <li>Chrome DevTools</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 mb-3">
+        <div class="card-box">
+          <ol>
+            <li>Learning roadmap</li>
+            <li>HTML &amp; CSS fundamentals</li>
+            <li>JavaScript basics (this course)</li>
+            <li>Bootstrap (latest lecture)</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="accordion-list">
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleFAQ('faq1')">What was this site built for?</button>
+        <div class="accordion-body" id="faq1">
+          <p>It's the course project for CIS 201 &ndash; Fundamentals of Web Design, showing HTML, CSS and JavaScript together.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleFAQ('faq2')">What pages does the site have?</button>
+        <div class="accordion-body" id="faq2">
+          <p>Home, About, Projects and Contact &ndash; all linked through the navigation menu at the top.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleFAQ('faq3')">Is the dark mode on while you're on this page?</button>
+        <div class="accordion-body" id="faq3">
+          <p>Yes &ndash; use the Dark Mode button in the footer. It resets when you move to a new page, since it's just a quick style toggle.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer text-center py-4">
+    <p>Today is: <span id="current-date"></span></p>
+    <p>
+      <a href="index.html">Home</a> &middot;
+      <a href="projects.html">Projects</a> &middot;
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>&copy; <span id="footer-year"></span> Hassan &amp; Abdullah &mdash; CIS 201 Course Project</p>
+    <button id="themeToggle" onclick="toggleDarkMode()" class="btn btn-outline-light btn-sm mt-2">Dark Mode</button>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

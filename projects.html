@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hassan & Abdullah | Projects</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="showCurrentDate(); showFooterYear();">
+
+  <nav class="navbar navbar-expand-md navbar-dark site-header">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Hassan &amp; Abdullah</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h1>Our Projects</h1>
+    <p>A few practice projects from this course and our own learning. Each card is a short, self-contained idea rather than a live deployed app.</p>
+
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card-box text-center">
+          <img src="images/project1.png" alt="Campus Events App cover graphic">
+          <h3>Campus Events App</h3>
+          <p>A concept page for browsing and RSVPing to university events.</p>
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">By Hassan</span>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card-box text-center">
+          <img src="images/project2.png" alt="Budget Tracker cover graphic">
+          <h3>Budget Tracker</h3>
+          <p>A simple form-based tool for logging daily expenses by category.</p>
+          <span class="tag">HTML</span><span class="tag">JavaScript</span><span class="tag">By Abdullah</span>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card-box text-center">
+          <img src="images/project3.png" alt="Weather Dashboard cover graphic">
+          <h3>Weather Dashboard</h3>
+          <p>A layout practicing cards, grids, and responsive design.</p>
+          <span class="tag">CSS</span><span class="tag">Responsive</span><span class="tag">By Both</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title mt-5">Project Cost Estimator</h2>
+    <p class="text-center">A small JavaScript demo: pick a project type and estimated hours to calculate a rough cost.</p>
+
+    <div class="calc-box">
+      <div class="calc-row">
+        <label for="project-type">Project type</label>
+        <select id="project-type" class="form-select">
+          <option value="landing">Landing page</option>
+          <option value="portfolio">Portfolio site</option>
+          <option value="ecommerce">Online store</option>
+          <option value="webapp">Web application</option>
+        </select>
+      </div>
+      <div class="calc-row">
+        <label for="project-hours">Estimated hours</label>
+        <input type="number" id="project-hours" class="form-control" min="1" value="10">
+      </div>
+      <button class="btn btn-warning" type="button" onclick="estimateCost()">Calculate</button>
+      <p id="calc-output"></p>
+    </div>
+  </main>
+
+  <footer class="site-footer text-center py-4">
+    <p>Today is: <span id="current-date"></span></p>
+    <p>
+      <a href="index.html">Home</a> &middot;
+      <a href="about.html">About</a> &middot;
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>&copy; <span id="footer-year"></span> Hassan &amp; Abdullah &mdash; CIS 201 Course Project</p>
+    <button id="themeToggle" onclick="toggleDarkMode()" class="btn btn-outline-light btn-sm mt-2">Dark Mode</button>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
